@@ -1,0 +1,1 @@
+Guidelines on what the game should look like:
